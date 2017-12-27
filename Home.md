@@ -3,10 +3,7 @@
 ## Première carte 
 
 
-***
-
-
-
+> * * 
 <!DOCTYPE html>
 <html>
 <head>
@@ -35,5 +32,3 @@ var map = new mapboxgl.Map({
 
 </body>
 </html>
-
-***
